@@ -16,11 +16,7 @@
                                 <i class="ri-facebook-fill"></i>
                             </a>
                         </li>
-                        <li class="d-inline-block">
-                            <a href="https://x.com/home" target="_blank">
-                                <i class="ri-twitter-x-fill"></i>
-                            </a>
-                        </li>
+                       
                         <li class="d-inline-block">
                             <a href="https://www.linkedin.com/" target="_blank">
                                 <i class="ri-linkedin-fill"></i>
@@ -72,30 +68,31 @@
                     <h3>Our Courses</h3>
                     <ul class="list-unstyled ps-0 mb-0">
                         <li>
-                            <a href="blog-with-sidebar.html">
-                                Data science and data Analytics course
+                            <a href="./mechanical-draughtsman.php">
+                                Mechanical Draughtsman
                             </a>
                         </li>
                         <li>
-                            <a href="terms-conditions.html">
-                              Civil Courses
+                            <a href="./autocad-mechanical.php">
+                              AutoCAD Mechanical 
                             </a>
                         </li>
                         <li>
-                            <a href="courses-details.html">
-                                Mechanical Courses
+                            <a href="./civil-draughtsman.php">
+                               Civil Draughtsman
                             </a>
                         </li>
                         <li>
-                            <a href="privacy-policy.html">
-                              AutoCAD 2D - 3D
+                            <a href="./python-full-stack-development.php">
+                              Python Full Stack Dev
                             </a>
                         </li>
                         <li>
-                            <a href="blog-standard.html">
-                               Revit Architecture
+                            <a href="./java-full-stack-development.php">
+                              Java Full Stack Dev
                             </a>
                         </li>
+                        
                     </ul>
                 </div>
             </div>
@@ -114,7 +111,7 @@
                         </li>
                         <li>
                            <i class="ri-map-pin-fill"></i>
-                           <a>Near Shivaji Statue, Group No.1, Jai Bhawani Marg, TK Kambla Marg, Vikhroli East, Mumbai, Maharashtra 400083 </a>
+                           <a>Vikhroli East, Mumbai, Maharashtra 400083 </a>
                         </li>
                         <li>
                           <i class="ri-global-line"></i>
@@ -162,7 +159,7 @@
                 <div class="copyright-list" data-cue="slideInUp">
                     <ul class="list-unstyled ps-0 mb-0">
                         <li class="d-inline-block">
-                            <a href="blog-details.html" class="active">
+                            <a href="" class="active">
                                 Company
                             </a>
                         </li>
@@ -172,12 +169,12 @@
                             </a>
                         </li>
                         <li class="d-inline-block">
-                            <a href="privacy-policy.html">
+                            <a href="">
                                 Privacy
                             </a>
                         </li>
                         <li class="d-inline-block">
-                            <a href="contact.html">
+                            <a href="">
                                 Contact
                             </a>
                         </li>
@@ -193,6 +190,63 @@
     </div>
 </div>
 <!-- End Copyright Area -->
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/919876543210"
+   class="whatsapp-chat"
+   rel="nofollow"
+   target="_blank">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+         alt="WhatsApp Chat">
+</a>
+
+<!-- Payment Button -->
+<a href="#payment-popup"
+   class="payment-btn">
+<img src="https://cdn-icons-png.flaticon.com/512/2331/2331941.png"
+     alt="Secure Payment">
+</a>
+
+<!-- Payment Popup -->
+<div id="payment-popup" class="payment-popup">
+
+    <div class="payment-box">
+
+        <a href="#" class="close-popup">&times;</a>
+
+        <h3>Course Fee Payment</h3>
+
+        <!-- QR Code -->
+        <img src="./assets/images/qr-code.jpeg"
+             alt="QR Code"
+             class="qr-image">
+
+        <p class="payment-text">
+            Please complete the payment using the QR code above.
+        </p>
+
+        <div class="payment-policy">
+            <h5>Important Instructions:</h5>
+
+            <ul>
+                <li>After payment, please call or WhatsApp us for confirmation.</li>
+                <li>Share your payment screenshot for verification.</li>
+                <li>Your admission will be confirmed only after payment verification.</li>
+                <li>Keep the transaction ID safe for future reference.</li>
+            </ul>
+        </div>
+
+        <a href="tel:+919876543210" class="confirm-btn">
+            Call for Confirmation
+        </a>
+
+    </div>
+</div>
+
+
+<a href="https://wa.me/919876543210" class="whatsapp-chat" rel="nofollow" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat"></a>
 
 <script>
     document.getElementById("year").textContent = new Date().getFullYear();

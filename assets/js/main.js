@@ -227,3 +227,23 @@ if (getSortingId) {
 
 // ScrollCue
 scrollCue.init();
+
+
+function showModule(moduleId, element) {
+
+    // Remove active class from left items
+    document.querySelectorAll('.module-item').forEach(item => {
+        item.classList.remove('active');
+    });
+
+    // Add active class to clicked item
+    element.classList.add('active');
+
+    // Hide all right contents
+    document.querySelectorAll('.module-content').forEach(content => {
+        content.classList.remove('active-content');
+    });
+
+    // Show selected content
+    document.getElementById(moduleId).classList.add('active-content');
+}

@@ -233,6 +233,377 @@
     </div>
     <!-- End About Area -->
 
+    <!-- Start Courses Grid Area -->
+    <div class="courses-grid-area pt-136 pb-110">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="d-inline-block sub-title">Our Courses</span>
+
+                <h2>
+                    Top Courses at
+                    <span class="position-relative">
+                        SkillUM
+                        <img src="assets/images/shapes/title-shape.svg" alt="shape">
+                    </span>
+                </h2>
+            </div>
+
+            <div class="row process" data-cues="fadeIn">
+
+                <!-- Course Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./mechanical-draughtsman.php">
+                                <img src="assets/images/courses/mechanical-draughtsman1.avif" alt="Mechanical Draughtsman">
+                            </a>
+                            <span class="price">Mechanical</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./mechanical-draughtsman.php">
+                                    Mechanical Draughtsman
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        25 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        6 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.9
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./autocad-mechanical.php">
+                                <img src="assets/images/courses/autocad-mechnical.avif" alt="AutoCAD Mechanical">
+                            </a>
+                            <span class="price">Mechanical</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./autocad-mechanical.php">
+                                    AutoCAD Mechanical
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        20 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.8
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./solidworks-mechanical.php">
+                                <img src="assets/images/courses/solidworks.avif" alt="Solidworks">
+                            </a>
+                            <span class="price">Mechanical</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./solidworks-mechanical.php">
+                                    Solidworks
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        18 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        3 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.9
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./civil-draughtsman.php">
+                                <img src="assets/images/courses/civil-d1.jpg" alt="Civil Draughtsman">
+                            </a>
+                            <span class="price">Civil BIM</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./civil-draughtsman.php">
+                                    Civil Draughtsman
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        22 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        5 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.7
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./autocad-civil.php">
+                                <img src="assets/images/courses/civil-autocad2.jpg" alt="AutoCAD Civil">
+                            </a>
+                            <span class="price">Civil BIM</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./autocad-civil.php">
+                                    AutoCAD Civil
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        15 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        3 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.8
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./plc-scada-ia.php">
+                                <img src="assets/images/courses/plc1.avif" alt="PLC Scada">
+                            </a>
+                            <span class="price">Industrial Automation</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./plc-scada-ia.php">
+                                    PLC Scada
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        20 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.9
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./python-full-stack-development.php">
+                                <img src="assets/images/courses/python1.png" alt="Python Full Stack">
+                            </a>
+                            <span class="price">Data Science/IT</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./python-full-stack-development.php">
+                                    Python Full Stack Development
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        30 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        6 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        5.0
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 8 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./advance-excel-course.php">
+                                <img src="assets/images/courses/advanced-excel1.avif" alt="Advance Excel">
+                            </a>
+                            <span class="price">Data Science/IT</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./advance-excel-course.php">
+                                    Advance Excel
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        16 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        2 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        4.9
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 9 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-courses-card style-2">
+                        <div class="image position-relative">
+                            <a href="./power-bi-course.php">
+                                <img src="assets/images/courses/powerbi3.jpg" alt="Power BI">
+                            </a>
+                            <span class="price">Data Science/IT</span>
+                        </div>
+
+                        <div class="content">
+                            <h3 class="course-card-title">
+                                <a href="./power-bi-course.php">
+                                    Power BI
+                                </a>
+                            </h3>
+
+                            <div class="list-info d-flex align-items-center justify-content-between">
+                                <ul class="list-unstyled ps-0 mb-0">
+                                    <li class="d-inline-block">
+                                        18 Lessons
+                                        <img src="assets/images/icon/lessons.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        3 Months
+                                        <img src="assets/images/icon/watch.svg" alt="icon">
+                                    </li>
+
+                                    <li class="d-inline-block">
+                                        5.0
+                                        <img src="assets/images/icon/star.svg" alt="icon">
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
 
 
     <!-- Start Video Area -->
@@ -266,7 +637,7 @@
     <!-- End Video Area -->
 
 
-    
+
 
 
     <!-- Start Choose Area -->

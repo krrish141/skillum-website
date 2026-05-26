@@ -35,7 +35,7 @@
                 <h2>About Us</h2>
                 <ul class="list-unstyled ps-0 mb-0">
                     <li class="d-inline-block">
-                        <a href="index.html">
+                        <a href="./index.php">
                             Home
                         </a>
                     </li>

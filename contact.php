@@ -34,7 +34,7 @@
                     <h2>Contact Us</h2>
                     <ul class="list-unstyled ps-0 mb-0">
                         <li class="d-inline-block">
-                            <a href="index.html">
+                            <a href="index.php">
                                 Home
                             </a>
                         </li>
@@ -106,7 +106,7 @@
                                 </div>
                                 <div class="content">
                                     <h3>Office :</h3>
-                                    <span>Near Shivaji Statue, Group No.1, Jai Bhawani Marg, TK Kambla Marg, Vikhroli East, Mumbai, Maharashtra 400083</span>
+                                    <span> Vikhroli East, Mumbai, Maharashtra 400083</span>
                                 </div>
                             </div>
                         </div>
@@ -117,17 +117,17 @@
                                 <div class="row">
                                     <div class="col-lg-6 col-md-6">
                                         <div class="form-group">
-                                            <input type="text" class="form-control" placeholder="Name*">
+                                            <input type="text" class="form-control" placeholder="Name*" required>
                                         </div>
                                     </div>
                                     <div class="col-lg-6 col-md-6">
                                         <div class="form-group">
-                                            <input type="email" class="form-control" placeholder="Email*">
+                                            <input type="email" class="form-control" placeholder="Email*" required>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="form-group">
-                                    <input type="text" class="form-control" placeholder="Website Address">
+                                    <input type="text" class="form-control" placeholder="Phone Number*" required>
                                 </div>
                                 <div class="form-group">
                                     <textarea class="form-control textarea" placeholder="Your Message*"></textarea>
